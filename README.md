@@ -57,7 +57,3 @@ A separate transfer test removed all training loads touching eight randomly sele
 - **Price.** The spline estimates log dollars per mile. Huber weighting limits the influence of extreme training prices. Historical route residuals adjust the estimate for recurring pickup–delivery pairs. The adjustments shrink toward zero when a route has little history. New cities can use their supplied coordinates. Converting back to dollars per mile and multiplying by distance gives the total price.
 
 The implementation is in [freight_model.py](freight_model.py). The date splits, selection, final fit and ID matching are in [run_assessment.py](run_assessment.py). The report builder in [make_report.py](make_report.py) uses the metric results and embeds the PNG produced by the provided [score.py](score.py).
-
-## Submit
-
-Provide an accessible GitHub repository containing the solution, dependencies and run instructions. Submit `validation_predictions.csv`, `freight_rate_report.pdf`, and a 2–3 minute Loom link with your camera on. In the recording, cover the exploration findings, data-quality issues and treatment, model choice, training and validation split, and the most important code. The original requirements are in the [assessment brief](freight-rate-ml-assessment-1-.pdf).
